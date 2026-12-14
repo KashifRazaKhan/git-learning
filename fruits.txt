@@ -4,3 +4,4 @@ Cherries
 Grapes
 Dragonfruit
 Elderberry
+Figs
